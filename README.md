@@ -165,13 +165,15 @@ Below is a detailed comparison of commercial Cloud Data Compute platforms, Serve
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Compute&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Compute&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Compute&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Data-Compute&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the data engineering community!
+Thank you for exploring **Awesome Cloud Data Compute**! 🙏 If you find this repository helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with the data engineering community.
+
+If you'd like to support ongoing maintenance and curation, you can also ☕ [Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)!
 
 ---
 
