@@ -1,28 +1,17 @@
 # Awesome-Cloud-Data-Compute
 
+![Awesome Cloud Data Compute Banner](assets/banner.svg)
+
 ## Top Cloud Data Compute Tools Ecosystem
-
-
-
-
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Data-Compute?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Data-Compute/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Data-Compute?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Data-Compute/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,7 +105,7 @@ This repository tracks the modern cloud data compute landscape across two distin
 
 
 
-> The global Cloud Data Warehouse and Data Lakehouse Compute market exceeds **$35 billion+** in 2026 and is projected to surpass **$85 billion by 2033** (**13.5%+ CAGR**), propelled by open-table interoperability (**Apache Iceberg** / **Delta Lake**) and AI/ML data pipelines. Hyperscale cloud engines (**Google BigQuery**, **Amazon EMR**, **Databricks Compute**, **Snowflake**) anchor enterprise data estates, specialized high-speed compute clouds (**ClickHouse Cloud**, **Modal**, **Anyscale**, **Starburst Galaxy**, **Dremio**, **Coiled**) dominate low-latency OLAP and Python/AI workloads, and open-source engines (**Apache Spark**, **ClickHouse**, **DuckDB**, **Trino**, **Ray**, **Apache Flink**) form the foundational runtime layer.
+> The global Cloud Data Warehouse and Data Lakehouse Compute market exceeds **$35 billion+** in 2026 and is projected to surpass **$85 billion by 2033** (**13.5%+ CAGR**), propelled by open-table interoperability (**Apache Iceberg** / **Delta Lake**) and AI/ML data pipelines. The market is **concentrated at the hyperscale enterprise layer**—anchored by **Google BigQuery**, **Amazon EMR**, **Databricks Compute**, and **Snowflake**—while remaining **moderately fragmented across specialized compute niches** such as real-time OLAP (**ClickHouse Cloud**), serverless Python/GPU clouds (**Modal**, **Anyscale**), and federated query engines (**Starburst Galaxy**).
 
 
 
@@ -151,3 +140,51 @@ Below is a detailed comparison of commercial Cloud Data Compute platforms, Serve
 | **[Modal](https://modal.com)** | **~$1B+ Valuation** ($110M+ raised, Series B unicorn) | 🚀 High-speed serverless Python and GPU cloud runtime spinning up thousands of containers in sub-seconds for AI inference, batch ETL, and Sandboxes. | Custom Python containers, NVIDIA H100/H200/B200/A100 GPUs, distributed queues & volumes | **Pay-per-second** (CPU from **~$0.000013/core-sec**; NVIDIA L4/A100/H100 billed per second of execution) | **Permanent Free Tier**: **$30/month in free compute credits** every month on Starter plan (up to 3 seats) |
 
 | **[Anyscale](https://anyscale.com)** | **$1B+ Valuation** ($260M+ raised, Series C unicorn; Ray creators) | 🌐 Managed distributed AI and Python compute platform built on **Ray**, scaling data preprocessing, batch inference, and LLM fine-tuning across clouds. | Distributed Ray Core, Ray Data, Ray Train, Ray Serve, vLLM, AWS/GCP/Kubernetes | **Pay-as-you-go** (Compute uplift per vCPU/GPU-hr on top of AWS/GCP cloud instances; custom Enterprise) | **Free Trial**: **$100 in free trial credits** for hosted Anyscale workspaces and Ray clusters |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+- 🔥 **[Apache Spark](https://github.com/apache/spark)** <a href="https://github.com/apache/spark/stargazers"><img src="https://img.shields.io/github/stars/apache/spark?style=social&color=white" alt="Stars"/></a> — Unified analytics engine for large-scale batch and streaming data processing, SQL, and ML.
+- ⚡ **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="Stars"/></a> — High-performance, column-oriented SQL database management system for real-time OLAP.
+- 🤖 **[Ray](https://github.com/ray-project/ray)** <a href="https://github.com/ray-project/ray/stargazers"><img src="https://img.shields.io/github/stars/ray-project/ray?style=social&color=white" alt="Stars"/></a> — Unified framework for scaling AI and Python applications from a laptop to a cluster.
+- 🐻‍❄️ **[Polars](https://github.com/pola-rs/polars)** <a href="https://github.com/pola-rs/polars/stargazers"><img src="https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white" alt="Stars"/></a> — Lightning-fast DataFrame library written in Rust with lazy execution and Apache Arrow support.
+- 🦆 **[DuckDB](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="Stars"/></a> — In-process SQL OLAP database management system for fast analytical queries on Parquet, CSV, and Iceberg.
+- 🌊 **[Apache Flink](https://github.com/apache/flink)** <a href="https://github.com/apache/flink/stargazers"><img src="https://img.shields.io/github/stars/apache/flink?style=social&color=white" alt="Stars"/></a> — Stateful computations over unbounded and bounded data streams at scale.
+- 🏛️ **[Presto](https://github.com/prestodb/presto)** <a href="https://github.com/prestodb/presto/stargazers"><img src="https://img.shields.io/github/stars/prestodb/presto?style=social&color=white" alt="Stars"/></a> — Distributed SQL query engine for running interactive analytic queries against data sources of all sizes.
+- 🌸 **[Apache Doris](https://github.com/apache/doris)** <a href="https://github.com/apache/doris/stargazers"><img src="https://img.shields.io/github/stars/apache/doris?style=social&color=white" alt="Stars"/></a> — Easy-to-use, high-performance, real-time analytical database based on MPP architecture.
+- 🐍 **[Dask](https://github.com/dask/dask)** <a href="https://github.com/dask/dask/stargazers"><img src="https://img.shields.io/github/stars/dask/dask?style=social&color=white" alt="Stars"/></a> — Flexible parallel computing library for analytics in Python, scaling NumPy, pandas, and scikit-learn.
+- 🚀 **[Trino](https://github.com/trinodb/trino)** <a href="https://github.com/trinodb/trino/stargazers"><img src="https://img.shields.io/github/stars/trinodb/trino?style=social&color=white" alt="Stars"/></a> — Fast distributed SQL query engine for big data analytics across federated data sources.
+- ⭐ **[StarRocks](https://github.com/StarRocks/starrocks)** <a href="https://github.com/StarRocks/starrocks/stargazers"><img src="https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white" alt="Stars"/></a> — Next-generation sub-second MPP OLAP database for real-time analytics and data lakehouse queries.
+- ⚙️ **[Apache DataFusion](https://github.com/apache/datafusion)** <a href="https://github.com/apache/datafusion/stargazers"><img src="https://img.shields.io/github/stars/apache/datafusion?style=social&color=white" alt="Stars"/></a> — Extensible query execution framework written in Rust that uses Apache Arrow as its in-memory format.
+- 🍷 **[Apache Pinot](https://github.com/apache/pinot)** <a href="https://github.com/apache/pinot/stargazers"><img src="https://img.shields.io/github/stars/apache/pinot?style=social&color=white" alt="Stars"/></a> — Realtime distributed OLAP datastore designed to answer OLAP queries with low latency.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Compute&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Compute&Date)
+
+---
+
+## 💖 Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the data engineering community!
+
+---
+
+## 🤝 How to Contribute
+
+We welcome contributions from everyone—regardless of background, identity, or experience level. Whether you are fixing a typo, adding a new cloud compute engine, or updating pricing and benchmark details, your help makes this resource better for the entire community.
+
+1. Fork the repository.
+2. Create a feature branch (`git checkout -b feature/add-engine`).
+3. Commit your changes and open a Pull Request.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and free-tier limits are subject to change by their respective providers. Always verify current details on the official vendor documentation.

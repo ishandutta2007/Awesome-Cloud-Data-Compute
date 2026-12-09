@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111a36"/>
+      <stop offset="100%" stop-color="#09152b"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="150" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;180;150" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Background Data Flow Lines (kept subtle behind text) -->
+  <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 0 60 Q 300 20 600 60 T 1200 60" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 245 Q 300 285 600 245 T 1200 245" stroke-dasharray="10 8" stroke="#a78bfa">
+      <animate attributeName="stroke-dashoffset" from="0" to="36" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="132" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.5">
+      Awesome Cloud Data Compute
+    </text>
+    <text x="600" y="176" font-size="20" font-weight="500" fill="#cbd5e1">
+      Serverless SQL, Lakehouse Warehouses &amp; Distributed Python/GPU Clouds
+    </text>
+    <text x="600" y="214" font-size="14" font-weight="500" fill="#7dd3fc" opacity="0.9">
+      Spark  •  ClickHouse  •  DuckDB  •  Trino  •  Ray  •  Flink  •  Snowflake  •  Databricks
+    </text>
+  </g>
+</svg>
